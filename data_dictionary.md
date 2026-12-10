@@ -26,8 +26,8 @@
 
 ---
 
-## Intentional Teaching Quirks & Limitations
+## Intentional Limitations
 
-* **Synthetic simulation:** Because rows are generated for instructional practice, patterns are cleaner and more consistent than raw SIS or LMS exports—remind learners not to generalize findings to real institutions.
+* **Synthetic simulation:** Because rows are generated for instructional practice, patterns are cleaner and more consistent than raw SIS or LMS exports. Remind learners not to generalize findings to real institutions.
 * **Correlation vs. action:** A `support_flag` of `Yes` often appears alongside lower scores or more late work because flags are triggered when students struggle, not because support causes lower scores.
 * **Context behind numbers:** `notes` hints at real-world constraints (such as shift work, school board meetings, or district testing), while omitting other key variables like prior GPA, credit load, or assignment weighting.
