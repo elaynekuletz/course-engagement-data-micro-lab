@@ -13,7 +13,7 @@
 
 ---
 
-## License & Data Note
+## License & Data Notes
 
 This micro-lab is dedicated to the public domain under **CC0 1.0 Universal** (`https://creativecommons.org/publicdomain/zero/1.0/`). You are free to copy, adapt, translate, and share all materials without attribution or permission. See `license.txt` for full details.
 
