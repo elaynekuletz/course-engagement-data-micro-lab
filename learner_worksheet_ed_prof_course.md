@@ -25,7 +25,7 @@
 
 ## Step 1: Audit the Initial Claim (10 min)
 Review the claim that higher logins and on-time rates track with stronger assessment scores while `support_flag = Yes` rows show lower scores.
-* Where does the dataset align with that pattern, and where could a single summary metric mislead a decision-maker?
+* Where does the dataset align with that pattern, and how might a single summary metric mislead a decision-maker?
 
 ## Step 2: Disaggregate & Check Trigger Bias (15 min)
 * Group records by `modality`, `student_group`, or `section_id`. Where do subgroup differences emerge?
