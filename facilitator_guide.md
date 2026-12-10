@@ -70,7 +70,7 @@
 ## Additional Discussion Prompts
 
 * **If groups finish early:**
-  * *"What would change your recommendation if you learned this was the first time students used the LMS?"*
+  * *"What would change about your recommendation if you learned this was the first time students used the LMS?"*
 * **If claims sound too certain:**
   * *"What alternative explanation fits the exact same numbers?"*
 
