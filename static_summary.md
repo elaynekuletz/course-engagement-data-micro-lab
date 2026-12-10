@@ -5,7 +5,7 @@
 ## At a Glance
 * **Scope:** 200 student-section records across **Fall 2025** and **Spring 2026** (10 sections × 20 rows each; 4 departments; `In-Person`, `Online`, and `Hybrid` modalities).
 * **Student Groups:** `First-Gen`, `Traditional`, `Transfer`, and `Part-Time`.
-* **Support Flag Split:** **155 rows (`77.5%`)** have `support_flag = No`; **45 rows (`22.5%`)** have `support_flag = Yes`.
+* **Support Flag Split:** **155 rows (**`77.5%`**)** have `support_flag = No`; **45 rows (**`22.5%`**)** have `support_flag = Yes`.
 
 ## Typical Patterns You Will Spot
 * **Support Flag Clustering:** Every `support_flag = Yes` row in this dataset has `0.50–0.70` `on_time_rate` (`3–5` late assignments) and `assessment_score` values in the `68.0–79.0` range. Flags act as *early-warning/outreach markers*, not a cause of lower scores.
