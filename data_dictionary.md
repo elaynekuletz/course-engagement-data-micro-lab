@@ -11,7 +11,7 @@
 
 | Column Name | Data Type | Allowed / Expected Values | Definition & Notes for Learners |
 | :--- | :--- | :--- | :--- |
-| `student_id` | String | `S001`–`S200` | Anonymized synthetic identifier per row. Each row represents one student record in a given section. |
+| `student_id` | String | `S001`–`S200` | Anonymized student id per row. Each row represents one student record in a given section. |
 | `term` | String | `Fall 2025`, `Spring 2026` | Academic term in which the course section ran. Useful for checking term-to-term differences. |
 | `department` | String | `Curriculum & Instruction`, `Educational Leadership`, `Special & Inclusive Ed`, `Instructional Tech` | Academic unit offering the course section. |
 | `section_id` | String | `CI-201-A`, `CI-201-B`, `CI-201-C`, `EDL-510-A`, `EDL-510-B`, `EDL-510-C`, `SPED-405-A`, `SPED-405-B`, `IT-610-A`, `IT-610-B` | Specific course section identifier (10 sections, 20 rows each in the current file). |
@@ -20,9 +20,9 @@
 | `weekly_lms_logins` | Integer | Whole numbers (e.g., `5`–`26`) | Average weekly learning management system (LMS) logins recorded for the student. Higher logins do not automatically equal higher quality or deeper learning. |
 | `late_assignments` | Integer | Whole numbers (e.g., `0`–`5`) | Count of assignments submitted after the due date during the term. |
 | `on_time_rate` | Decimal | `0.00`–`1.00` (e.g., `0.50`–`1.00`) | Proportion of tracked assignments submitted on time. Check how this relates to `late_assignments` and course total assignments. |
-| `assessment_score` | Decimal | `0.0`–`100.0` (e.g., `68.0`–`94.0`) | Composite or key assessment score on a 100-point scale. |
+| `assessment_score` | Decimal | `0.0`–`100.0` (e.g., `68.0`–`94.0`) | Course average or key assessment score on a 100-point scale. |
 | `support_flag` | String | `Yes`, `No` | Indicates whether an advising, outreach, tutoring, or support flag was recorded. |
-| `notes` | String | Short text phrases | Brief contextual note (e.g., work conflicts, testing weeks, rubric questions, outreach). Helpful for generating hypotheses, not proof of causation. |
+| `notes` | String | Short text phrases | Brief contextual notes as if entered by instructors or counselors (e.g., work conflicts, testing weeks, rubric questions, outreach). Helpful for generating hypotheses, not proof of causation. |
 
 ---
 
