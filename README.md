@@ -29,13 +29,13 @@ Swap in your own institution's course modalities, create a "messy" variant with 
 ```text
 course-engagement-micro-lab/
 ├── README.md
+├── LICENSE.txt
 ├── course_engagement_micro_lab_200.csv
 ├── data_dictionary.md
 ├── facilitator_guide.md
 ├── facilitator_guide.pdf
 ├── learner_worksheet_faculty_pd.md
 ├── learner_worksheet_ed_prof_course.md
-├── LICENSE.txt
 ├── starter-summary.py
 └── static_summary_snapshot.md
 
