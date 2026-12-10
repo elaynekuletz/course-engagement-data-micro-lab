@@ -1,6 +1,6 @@
 # Static Snapshot: Course Engagement Micro-Lab (200 Records)
 
-> **Note:** Synthetic teaching dataset (`course_engagement_micro_lab_200.csv`) for practice only—not real student records.
+> **Note:** Simulated teaching dataset (`course_engagement_micro_lab_200.csv`), for practice only (contains no real student data).
 
 ## At a Glance
 * **Scope:** 200 student-section records across **Fall 2025** and **Spring 2026** (10 sections × 20 rows each; 4 departments; `In-Person`, `Online`, and `Hybrid` modalities).
