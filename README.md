@@ -32,7 +32,6 @@ course-engagement-micro-lab/
 ├── course_engagement_micro_lab_200.csv
 ├── data_dictionary.md
 ├── facilitator_guide.md
-├── facilitator_guide.pdf
 ├── learner_worksheet_faculty_pd.md
 ├── learner_worksheet_ed_prof_course.md
 ├── starter-summary.py
