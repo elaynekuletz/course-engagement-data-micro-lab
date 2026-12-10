@@ -2,7 +2,7 @@
 
 * **Dataset:** `course_engagement_micro_lab_200.csv` (200 synthetic student-section records)
 * **Session Length:** 25–35 minutes (small-group or individual reflection)
-* **Goal:** Spot what course averages and support flags hide, and design one low-burden instructional tweak.
+* **Goal:** Discuss what course averages and support flags can hide and consider potential instructional adjustments.
 
 ---
 
@@ -33,9 +33,9 @@ A colleague says: *"Students with more LMS logins and on-time work do better, an
 * Look at `support_flag = Yes` rows. Why is a lower score on flagged rows not proof that support outreach hurts or fails?
 
 ## Step 3: Name Missing Context (5 min)
-* Name **two** missing factors (such as credit load, work schedules, or assignment weights) that would change how you read these numbers.
+* Consider missing factors (such as credit load, work schedules, or assignment weights) that would change how you read these numbers.
 * Which `notes` entries suggest life/schedule friction rather than a lack of effort?
 
-## Step 4: Propose One Low-Burden Course Tweak (5–10 min)
-* Write **one small syllabus, pacing, or check-in adjustment** you could pilot next term without adding busywork for students or yourself.
-* Name **one simple check** you would use afterward to see if it helped.
+## Step 4: Propose One Low-Burden Course Adjustment (5–10 min)
+* Propose a **small syllabus, pacing, or check-in adjustment** to pilot next term without adding busywork for students or the instructor.
+* Name **one simple check** that to use afterward to see if that adjustment had the desired impact.
