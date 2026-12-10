@@ -1,0 +1,187 @@
+student_id,term,department,section_id,modality,student_group,weekly_lms_logins,late_assignments,on_time_rate,assessment_score,support_flag,notes
+S001,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,First-Gen,14,1,0.9,86.5,No,Steady participation
+S002,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Traditional,18,0,1,91,No,Consistent weekly logs
+S003,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Transfer,9,3,0.7,76,Yes,Missed week 4 lab
+S004,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Part-Time,7,4,0.6,72.5,Yes,Evening work conflict
+S005,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Traditional,16,1,0.9,88,No,On track
+S006,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,First-Gen,11,2,0.8,82,No,Midterm rebound
+S007,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Transfer,13,1,0.9,85,No,Strong peer discussion
+S008,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Part-Time,6,4,0.6,71,Yes,Advisor outreach logged
+S009,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Traditional,19,0,1,93.5,No,High engagement
+S010,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,First-Gen,12,2,0.8,83.5,No,Regular office hours
+S011,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Transfer,8,3,0.7,77.5,Yes,Late module 2 submission
+S012,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Part-Time,10,2,0.8,81,No,Weekend catch-up pattern
+S013,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Traditional,15,1,0.9,87,No,Steady scores
+S014,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,First-Gen,13,1,0.9,86,No,Active in group work
+S015,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Transfer,7,4,0.6,73,Yes,Transfer credit transition
+S016,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Part-Time,8,3,0.7,75.5,Yes,Travel for job
+S017,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Traditional,17,0,1,90.5,No,No missing work
+S018,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,First-Gen,10,2,0.8,80.5,No,Steady progress
+S019,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Transfer,12,1,0.9,84.5,No,Improved after quiz 2
+S020,Fall 2025,Curriculum & Instruction,CI-201-A,In-Person,Part-Time,5,5,0.5,68,Yes,At-risk alert sent
+S021,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,22,1,0.9,89,No,Async binge logins
+S022,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,25,0,1,92,No,High async logins
+S023,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Transfer,19,2,0.8,83,No,Late discussion post
+S024,Fall 2025,Curriculum & Instruction,CI-201-B,Online,First-Gen,20,1,0.9,87.5,No,Uses video transcripts
+S025,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,11,4,0.6,72,Yes,Shift worker schedule
+S026,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Traditional,16,2,0.8,84,No,Moderate engagement
+S027,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,24,0,1,91.5,No,Strong self-pacing
+S028,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Transfer,14,3,0.7,78.5,Yes,LMS navigation issue
+S029,Fall 2025,Curriculum & Instruction,CI-201-B,Online,First-Gen,18,1,0.9,86.5,No,Consistent check-ins
+S030,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,9,4,0.6,70.5,Yes,Missed peer review
+S031,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Traditional,21,1,0.9,88.5,No,High completion rate
+S032,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Transfer,15,2,0.8,82,No,Steady online work
+S033,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,26,0,1,94,No,Night owl study habit
+S034,Fall 2025,Curriculum & Instruction,CI-201-B,Online,First-Gen,12,3,0.7,76.5,Yes,Childcare disruption
+S035,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Traditional,17,1,0.9,87,No,On schedule
+S036,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,10,4,0.6,73.5,Yes,Tutoring invited
+S037,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Transfer,20,1,0.9,86,No,Strong final project
+S038,Fall 2025,Curriculum & Instruction,CI-201-B,Online,First-Gen,15,2,0.8,81.5,No,Mid-term dip recovered
+S039,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Part-Time,23,1,0.9,90,No,Reliable submissions
+S040,Fall 2025,Curriculum & Instruction,CI-201-B,Online,Traditional,14,2,0.8,82.5,No,Average pacing
+S041,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,12,1,0.9,88.5,No,Principal intern cohort
+S042,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,10,2,0.8,84,No,District budget crunch week
+S043,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,First-Gen,14,1,0.9,89,No,Active seminar voice
+S044,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,8,3,0.7,79,Yes,School board meeting overlap
+S045,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Transfer,11,1,0.9,86.5,No,Smooth program entry
+S046,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Traditional,15,0,1,92,No,Early assignment drafts
+S047,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,9,2,0.8,82.5,No,Coach check-in held
+S048,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,First-Gen,13,1,0.9,87.5,No,Strong policy brief
+S049,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,7,4,0.6,74.5,Yes,Accreditation prep load
+S050,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Transfer,12,1,0.9,85.5,No,Consistent hybrid attendance
+S051,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,11,2,0.8,83,No,Late rubric reflection
+S052,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Traditional,14,1,0.9,88,No,Steady performance
+S053,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,First-Gen,10,2,0.8,81,No,Peer feedback helpful
+S054,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,6,4,0.6,73,Yes,Extended deadline granted
+S055,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Transfer,13,1,0.9,86,No,Well-paced case study
+S056,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,12,1,0.9,87,No,High applied relevance
+S057,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Traditional,16,0,1,91.5,No,Exemplary capstone draft
+S058,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,First-Gen,9,3,0.7,78,Yes,Writing center referral
+S059,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Part-Time,11,1,0.9,85,No,On track
+S060,Fall 2025,Educational Leadership,EDL-510-A,Hybrid,Transfer,10,2,0.8,82,No,Moderate login frequency
+S061,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,18,1,0.9,89.5,No,Remote district lead
+S062,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,14,2,0.8,83.5,No,Late data table upload
+S063,Fall 2025,Educational Leadership,EDL-510-B,Online,First-Gen,16,1,0.9,88,No,Strong discussion posts
+S064,Fall 2025,Educational Leadership,EDL-510-B,Online,Transfer,12,3,0.7,77,Yes,New LMS workflow
+S065,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,8,4,0.6,72.5,Yes,Sick leave week 5
+S066,Fall 2025,Educational Leadership,EDL-510-B,Online,Traditional,19,0,1,93,No,High quiz average
+S067,Fall 2025,Educational Leadership,EDL-510-B,Online,First-Gen,15,1,0.9,86.5,No,Steady weekly cadence
+S068,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,13,2,0.8,82,No,Weekend submissions
+S069,Fall 2025,Educational Leadership,EDL-510-B,Online,Transfer,17,1,0.9,87.5,No,Clear equity framing
+S070,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,7,4,0.6,71.5,Yes,Follow-up call completed
+S071,Fall 2025,Educational Leadership,EDL-510-B,Online,Traditional,16,1,0.9,88.5,No,Consistent scores
+S072,Fall 2025,Educational Leadership,EDL-510-B,Online,First-Gen,11,2,0.8,80,No,Needs rubric clarification
+S073,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,20,0,1,91,No,Early module completion
+S074,Fall 2025,Educational Leadership,EDL-510-B,Online,Transfer,10,3,0.7,76,Yes,Time zone mismatch
+S075,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,14,2,0.8,83,No,Steady progress
+S076,Fall 2025,Educational Leadership,EDL-510-B,Online,Traditional,18,1,0.9,89,No,High participation
+S077,Fall 2025,Educational Leadership,EDL-510-B,Online,First-Gen,13,1,0.9,85.5,No,Improved rubric score
+S078,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,6,5,0.5,69,Yes,Support plan active
+S079,Fall 2025,Educational Leadership,EDL-510-B,Online,Transfer,15,1,0.9,86,No,Strong synthesis
+S080,Fall 2025,Educational Leadership,EDL-510-B,Online,Part-Time,12,2,0.8,81.5,No,On track
+S081,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,First-Gen,15,1,0.9,88,No,IEP case lab active
+S082,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Traditional,17,0,1,92.5,No,Strong field notes
+S083,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Transfer,9,3,0.7,77.5,Yes,Placement schedule shift
+S084,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Part-Time,11,2,0.8,82.5,No,Paraeducator schedule
+S085,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,First-Gen,13,1,0.9,86,No,Attends review sessions
+S086,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Traditional,16,1,0.9,89,No,Consistent lab work
+S087,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Transfer,14,1,0.9,85.5,No,Good adaptation
+S088,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Part-Time,7,4,0.6,72,Yes,Practicum travel strain
+S089,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,First-Gen,12,2,0.8,81.5,No,Steady growth
+S090,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Traditional,18,0,1,94,No,Top quartile quiz scores
+S091,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Transfer,8,3,0.7,76.5,Yes,Missing accommodation log
+S092,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Part-Time,10,2,0.8,80.5,No,Late Friday upload
+S093,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,First-Gen,14,1,0.9,87,No,Engaged in debriefs
+S094,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Traditional,15,1,0.9,88.5,No,Reliable submissions
+S095,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Transfer,12,2,0.8,83,No,Solid reflection
+S096,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Part-Time,6,4,0.6,71,Yes,Check-in scheduled
+S097,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,First-Gen,13,1,0.9,85,No,Steady progress
+S098,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Traditional,17,0,1,91,No,No late work
+S099,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Transfer,10,2,0.8,81,No,Revising draft 1
+S100,Spring 2026,Special & Inclusive Ed,SPED-405-A,In-Person,Part-Time,9,3,0.7,75,Yes,Workload spike
+S101,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,14,1,0.9,88.5,No,Strong case analysis
+S102,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,First-Gen,12,2,0.8,82,No,Uses study guide
+S103,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Transfer,16,1,0.9,87,No,Active forum posts
+S104,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Traditional,15,1,0.9,89,No,Steady scores
+S105,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,8,4,0.6,73.5,Yes,Missed hybrid session
+S106,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,First-Gen,13,1,0.9,86,No,Consistent effort
+S107,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Transfer,11,2,0.8,81.5,No,Moderate logins
+S108,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Traditional,18,0,1,93,No,High accuracy
+S109,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,10,2,0.8,82.5,No,Weekend catch-up
+S110,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,First-Gen,9,3,0.7,76,Yes,Coaching outreach
+S111,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Transfer,14,1,0.9,85.5,No,Good alignment
+S112,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Traditional,16,1,0.9,88,No,On track
+S113,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,12,2,0.8,83,No,Steady pacing
+S114,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,First-Gen,15,1,0.9,87.5,No,Strong rubric alignment
+S115,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Transfer,7,4,0.6,72,Yes,Needs syllabus pacing tip
+S116,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Traditional,17,0,1,91.5,No,Top lab score
+S117,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,11,2,0.8,81,No,Late quiz attempt
+S118,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,First-Gen,13,1,0.9,84.5,No,Helpful peer group
+S119,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Transfer,10,2,0.8,80.5,No,Average engagement
+S120,Spring 2026,Special & Inclusive Ed,SPED-405-B,Hybrid,Part-Time,15,1,0.9,88,No,Smooth module completion
+S121,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,21,1,0.9,90,No,Ed tech coach
+S122,Spring 2026,Instructional Tech,IT-610-A,Online,Transfer,16,2,0.8,84,No,Testing LMS analytics
+S123,Spring 2026,Instructional Tech,IT-610-A,Online,First-Gen,18,1,0.9,88.5,No,Detailed prototype
+S124,Spring 2026,Instructional Tech,IT-610-A,Online,Traditional,19,0,1,92.5,No,Clean code & docs
+S125,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,9,4,0.6,73,Yes,District rollout crunch
+S126,Spring 2026,Instructional Tech,IT-610-A,Online,Transfer,14,2,0.8,82.5,No,Good peer critique
+S127,Spring 2026,Instructional Tech,IT-610-A,Online,First-Gen,15,1,0.9,86.5,No,Steady progress
+S128,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,22,0,1,93.5,No,High async activity
+S129,Spring 2026,Instructional Tech,IT-610-A,Online,Traditional,13,2,0.8,81.5,No,Late video upload
+S130,Spring 2026,Instructional Tech,IT-610-A,Online,Transfer,11,3,0.7,77,Yes,API sandbox delay
+S131,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,17,1,0.9,88,No,Practical lesson plan
+S132,Spring 2026,Instructional Tech,IT-610-A,Online,First-Gen,12,2,0.8,82,No,Mid-course check-in
+S133,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,8,4,0.6,71.5,Yes,Support resource shared
+S134,Spring 2026,Instructional Tech,IT-610-A,Online,Traditional,20,0,1,94,No,Exemplary rubric
+S135,Spring 2026,Instructional Tech,IT-610-A,Online,Transfer,15,1,0.9,86,No,Strong collaboration
+S136,Spring 2026,Instructional Tech,IT-610-A,Online,First-Gen,14,2,0.8,83,No,Consistent weekly work
+S137,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,16,1,0.9,87.5,No,On schedule
+S138,Spring 2026,Instructional Tech,IT-610-A,Online,Transfer,10,3,0.7,76.5,Yes,Accessibility audit catch
+S139,Spring 2026,Instructional Tech,IT-610-A,Online,Traditional,18,1,0.9,89.5,No,High engagement
+S140,Spring 2026,Instructional Tech,IT-610-A,Online,Part-Time,13,2,0.8,82.5,No,Steady improvement
+S141,Fall 2025,Instructional Tech,IT-610-B,Hybrid,First-Gen,14,1,0.9,87,No,Strong lab execution
+S142,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,11,2,0.8,82,No,Late discussion reply
+S143,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Transfer,13,1,0.9,85.5,No,Smooth onboarding
+S144,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Traditional,17,0,1,91,No,Top presentation
+S145,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,7,4,0.6,72.5,Yes,Late-night work shifts
+S146,Fall 2025,Instructional Tech,IT-610-B,Hybrid,First-Gen,12,2,0.8,81,No,Steady progress
+S147,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Transfer,15,1,0.9,86.5,No,Clear data story
+S148,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Traditional,16,1,0.9,88.5,No,Consistent submissions
+S149,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,10,2,0.8,80.5,No,Needs pacing buffer
+S150,Fall 2025,Instructional Tech,IT-610-B,Hybrid,First-Gen,9,3,0.7,77,Yes,Office hours attended
+S151,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Transfer,14,1,0.9,85,No,Helpful peer feedback
+S152,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,13,1,0.9,87.5,No,Well-organized project
+S153,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Traditional,18,0,1,92,No,High scores across labs
+S154,Fall 2025,Instructional Tech,IT-610-B,Hybrid,First-Gen,11,2,0.8,82.5,No,Steady rebound
+S155,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Transfer,8,3,0.7,75.5,Yes,File format issue
+S156,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,12,2,0.8,83,No,On track
+S157,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Traditional,15,1,0.9,88,No,Reliable attendance
+S158,Fall 2025,Instructional Tech,IT-610-B,Hybrid,First-Gen,13,1,0.9,86,No,Strong reflection
+S159,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Transfer,11,2,0.8,81.5,No,Moderate logins
+S160,Fall 2025,Instructional Tech,IT-610-B,Hybrid,Part-Time,6,4,0.6,70,Yes,Follow-up sent
+S161,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,19,1,0.9,89,No,Evening study routine
+S162,Spring 2026,Curriculum & Instruction,CI-201-C,Online,First-Gen,15,2,0.8,83.5,No,Steady participation
+S163,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Transfer,12,3,0.7,77.5,Yes,Transfer advising check
+S164,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Traditional,17,0,1,91.5,No,On-time submissions
+S165,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,8,4,0.6,72,Yes,District testing week
+S166,Spring 2026,Curriculum & Instruction,CI-201-C,Online,First-Gen,14,1,0.9,86.5,No,Active discussion
+S167,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Transfer,16,1,0.9,87,No,Strong lesson design
+S168,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,11,2,0.8,81.5,No,Weekend catch-up
+S169,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Traditional,18,1,0.9,90,No,Consistent scores
+S170,Spring 2026,Curriculum & Instruction,CI-201-C,Online,First-Gen,10,3,0.7,76,Yes,Tutoring offered
+S171,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Transfer,14,1,0.9,85,No,Steady progress
+S172,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,21,0,1,92.5,No,High async engagement
+S173,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Traditional,15,2,0.8,83,No,Late peer comment
+S174,Spring 2026,Curriculum & Instruction,CI-201-C,Online,First-Gen,13,1,0.9,86,No,Clear rubric use
+S175,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Transfer,9,3,0.7,78,Yes,Revising quiz 1
+S176,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,12,2,0.8,82,No,Steady pacing
+S177,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Traditional,16,1,0.9,88.5,No,On track
+S178,Spring 2026,Curriculum & Instruction,CI-201-C,Online,First-Gen,14,1,0.9,85.5,No,Good lab work
+S179,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Transfer,11,2,0.8,81,No,Average engagement
+S180,Spring 2026,Curriculum & Instruction,CI-201-C,Online,Part-Time,7,4,0.6,71.5,Yes,Advisor check-in
+S181,Spring 2026,Educational Leadership,EDL-510-C,In-Person,First-Gen,13,1,0.9,87.5,No,Active seminar role
+S182,Spring 2026,Educational Leadership,EDL-510-C,In-Person,Part-Time,10,2,0.8,82.5,No,School event conflict
+S183,Spring 2026,Educational Leadership,EDL-510-C,In-Person,Transfer,12,1,0.9,86,No,Smooth transition
+S184,Spring 2026,Educational Leadership,EDL-510-C,In-Person,Traditional,16,0,1,91,No,Strong policy memo
+S185,Spring 2026,Educational Leadership,EDL-510-C,In-Person,Part-Time,8,3,0.7,76.5,Yes,Late reflection
+S186,Spring 2026,Educational Leadership,EDL-510-C,In-Person,First-Gen,14,1,0.9,88,No},
