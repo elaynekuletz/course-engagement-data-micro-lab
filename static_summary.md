@@ -13,6 +13,6 @@
 * **Context in** `notes`**:** Comments point to evening shifts, district testing weeks, school board overlaps, rubric questions, and outreach. These can be useful clues for hypotheses, but are not proof of root cause.
 
 ## 3-Question Group Debrief (15 Minutes)
-1. **What looks striking?** Which number or pattern catches your eye first?
+1. **What do you notice first?** Which number(s) or pattern(s) do you notice first?
 2. **What is missing?** What wouldn't you know without talking to students or checking for additional context?
 3. **What is a proportionate next step?** What small adjustment might help (and avoid overreacting to "noise")?
