@@ -2,7 +2,7 @@
 
 * **File:** `course_engagement_micro_lab_200.csv`
 * **Rows:** 200 student-section records across Fall 2025 and Spring 2026
-* **Data Type:** Synthetic teaching dataset created for higher-ed faculty professional development and graduate education-professional coursework (not empirical institutional reporting)
+* **Data Type:** Synthetic teaching dataset created for higher-ed professional development and graduate education coursework (not institutional reporting)
 * **Suggested License:** CC0 1.0 Universal
 
 ---
