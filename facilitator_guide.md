@@ -27,7 +27,7 @@
   * `on_time_rate`: `0.50` to `1.00`
   * `assessment_score`: `68.0` to `94.0`
 * **Key Debrief Anchors:**
-  * **Flagged vs. Unflagged:** All `support_flag = Yes` rows in this dataset have `on_time_rate` between `0.50` and `0.70` and `assessment_score` between `68.0` and `79.0`. Use this to highlight **trigger/selection bias**—flags follow struggle or outreach; they do not cause lower performance.
+  * **Flagged vs. Unflagged:** All `support_flag = Yes` rows in this dataset have `on_time_rate` between `0.50` and `0.70` and `assessment_score` between `68.0` and `79.0`. Use this to highlight trigger/selection bias. Flags follow struggle or outreach; they do not cause lower performance.
   * **High-Login / High-Score Pattern:** Rows with `on_time_rate = 1.00` (`0` late assignments) and `weekly_lms_logins` around `15–26` consistently sit in the `89.0–94.0` score band.
   * **Context Clues:** `Part-Time` and `Online` rows frequently mention work shifts, travel, district testing, or weekend catch-up—useful prompts for separating structural constraints from instructional issues.
 
