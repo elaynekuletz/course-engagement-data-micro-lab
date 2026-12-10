@@ -29,14 +29,14 @@ Review the claim that higher logins and on-time rates track with stronger assess
 
 ## Step 2: Disaggregate & Check Trigger Bias (15 min)
 * Group records by `modality`, `student_group`, or `section_id`. Where do subgroup differences emerge?
-* Examine `support_flag = Yes` rows. Explain **trigger/selection bias** in plain terms: why do flagged students often show lower scores or more late work even if support is helpful?
+* Examine `support_flag = Yes` rows. Explain trigger/selection bias in plain terms: why do flagged students often show lower scores or more late work even if support is helpful?
 
 ## Step 3: Identify Missing Variables & Structural Clues (10 min)
-* List **two** variables absent from this file that an instructional leader, coach, or faculty team would need before acting.
-* Sort sample entries in `notes` into **scheduling/work/life barriers** vs. **instructional/rubric/tool friction**.
+* List two variables absent from this file that an instructional leader, coach, or faculty team would need before acting.
+* Sort sample entries in `notes` into scheduling, personal, and logistical barriers vs. workflow and technology issues.
 
 ## Step 4: Draft a School or Team Memo (15–20 min)
-Write a **4–5 sentence memo** to a teaching team, principal, or department lead that states:
+Write a 4–5 sentence memo to an instructor, teaching team, or administrator that states:
 1. What this synthetic dataset *can* help surface early.
 2. What it *cannot* prove on its own.
-3. **One follow-up question or data check** to run before changing policy or launching a new intervention.
+3. One follow-up question or data check to run before changing policy or launching a new intervention.
