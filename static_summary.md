@@ -10,9 +10,9 @@
 ## Typical Patterns You Will Spot
 * **Support Flag Clustering:** Every `support_flag = Yes` row in this dataset has `0.50–0.70` `on_time_rate` (`3–5` late assignments) and `assessment_score` values in the `68.0–79.0` range. Flags act as *early-warning/outreach markers*, not a cause of lower scores.
 * **Modality & Pacing Differences:** `Online` rows often show higher `weekly_lms_logins` (including weekend or evening batching) than `In-Person` sections with similar scores.
-* **Context in** `notes`**:** Comments point to evening shifts, district testing weeks, school board overlaps, rubric questions, and outreach—useful clues for hypotheses, not proof of root cause.
+* **Context in** `notes`**:** Comments point to evening shifts, district testing weeks, school board overlaps, rubric questions, and outreach. These can be useful clues for hypotheses, but are not proof of root cause.
 
 ## 3-Question Group Debrief (15 Minutes)
 1. **What looks striking?** Which number or pattern catches your eye first?
-2. **What is missing?** What wouldn't you know without talking to students or checking more context?
-3. **What is a proportionate next step?** What small adjustment helps without overreacting to noise?
+2. **What is missing?** What wouldn't you know without talking to students or checking for additional context?
+3. **What is a proportionate next step?** What small adjustment might help (and avoid overreacting to "noise")?
