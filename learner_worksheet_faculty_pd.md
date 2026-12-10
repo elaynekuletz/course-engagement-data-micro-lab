@@ -37,5 +37,5 @@ A colleague says: *"Students with more LMS logins and on-time work do better, an
 * Which `notes` entries suggest life/schedule friction rather than a lack of effort?
 
 ## Step 4: Propose One Low-Burden Course Adjustment (5–10 min)
-* Propose a **small syllabus, pacing, or check-in adjustment** to pilot next term without adding busywork for students or the instructor.
-* Name **one simple check** that to use afterward to see if that adjustment had the desired impact.
+* Propose a small syllabus, pacing, or check-in adjustment to pilot next term without adding busywork for students or the instructor.
+* Suggest a way to check the adjustment after the term ends to see if it had the desired impact.
