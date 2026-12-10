@@ -1,4 +1,4 @@
-# Facilitator & Instructor Guide: Course Engagement Micro-Lab
+# Facilitator & Instructor Guide: Course Engagement Data Micro-Lab
 
 * **Target Audience(s):**
   * Higher education faculty professional development (PD)
