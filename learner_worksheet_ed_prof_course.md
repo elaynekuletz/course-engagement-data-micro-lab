@@ -1,8 +1,8 @@
-# Graduate Education Professional Course Worksheet: Data, Context & Practice Decisions
+# Graduate Course Worksheet: Data, Context, and Decisions
 
 * **Dataset:** `course_engagement_micro_lab_200.csv` (200 synthetic student-section records)
 * **Suggested Pacing:** 45–60 minute lab or 1-week asynchronous module
-* **Goal:** Diagnose metric limits and equity/context blind spots before recommending a school, team, or program action.
+* **Goal:** Diagnose metric limits and equity or context blind spots before recommending a class-, program-, or institution-level action.
 
 ---
 
