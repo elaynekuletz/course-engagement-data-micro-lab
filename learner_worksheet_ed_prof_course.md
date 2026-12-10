@@ -37,6 +37,6 @@ Review the claim that higher logins and on-time rates track with stronger assess
 
 ## Step 4: Draft a School or Team Memo (15–20 min)
 Write a 4–5 sentence memo to an instructor, teaching team, or administrator that states:
-1. What this synthetic dataset *can* help surface early.
-2. What it *cannot* prove on its own.
+1. Patterns this dataset helps to highlight.
+2. What this dataset can *not* prove on its own.
 3. One follow-up question or data check to run before changing policy or launching a new intervention.
