@@ -1,6 +1,6 @@
 # Course Engagement Data Micro-Lab (v1.0)
 
-**How to Use This in 3 Lines:** Built for higher-ed professional development (25–35 min workshop) and graduate education courses (45–60 min lab or 1-week module). Learners inspect a 200-row synthetic course-engagement dataset to spot metric traps, name missing context, and propose a proportionate next step. No coding is required; a short spreadsheet or Python starter is optional.
+**How to Use This:** Built for higher-ed professional development (25–35 min workshop) and graduate education courses (45–60 min lab or 1-week module). Learners inspect a 200-row synthetic course-engagement dataset to spot metric traps, name missing context, and propose a proportionate next step. No coding is required; a short spreadsheet or Python starter is optional.
 
 ---
 
