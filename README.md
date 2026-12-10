@@ -17,11 +17,10 @@
 
 This micro-lab is dedicated to the public domain under **CC0 1.0 Universal** (`https://creativecommons.org/publicdomain/zero/1.0/`). You are free to copy, adapt, translate, and share all materials without attribution or permission. See `license.txt` for full details.
 
-The included dataset (`course_engagement_micro_lab_200.csv`) consists of synthetic teaching data created for educational practice and is not empirical institutional reporting or real student data.
+The included dataset (`course_engagement_micro_lab_200.csv`) consists of synthetic teaching data created for educational practice and is not empirical institutional reporting or real student data. 
 
-### Remix Ideas
+**Remix Ideas:** Swap in your own institution's course modalities, create a "messy" variant with missing data, or pair the CSV with a local syllabus-review rubric.
 
-Swap in your own institution's course modalities, create a "messy" variant with missing data, or pair the CSV with a local syllabus-review rubric.
 ---
 
 ## Folder Structure
