@@ -78,5 +78,5 @@
 
 ## Accessibility & Data Privacy
 
-* **Accessibility:** Provide handouts in an accessible document or web format(s) alongside plain text.
-* **Data Privacy:** Remind learners to use *only* the provided dataset or other synthetically generated data—*never* upload real student or staff records into shared files or online spaces.
+* **Accessibility Recommendations:** Provide handouts in an accessible document or web format(s) alongside plain text. If adding additional material/making edits, check headings and provide alt text for added images. Do not use color as the only method of conveying information.
+* **Data Privacy Recommendation:** Remind learners to use *only* the provided dataset or other synthetically generated data. *Never* upload real student or staff records into shared files or online spaces.
