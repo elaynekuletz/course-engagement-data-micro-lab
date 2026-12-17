@@ -7,7 +7,7 @@
 ## What’s Included in This Starter Kit
 
 * `course_engagement_micro_lab_200.csv` — 200 synthetic student-section records across Fall 2025 and Spring 2026 (`CI-201`, `EDL-510`, `SPED-405`, `IT-610`).
-* `data_dictionary.md` — Field definitions, allowed values, and notes on built-in quirks and synthetic framing.
+* `data_dictionary.md` — Field definitions, allowed values, and notes.
 * `learner_worksheet.md` — Four-step activity guide (*Inspect the Claim*, *Find the Hidden Catch*, *Name Missing Context*, *Recommend a Measured Action*) with both Faculty PD and Ed-Prof course options.
 * `facilitator_guide.md` — Pacing options, coaching notes for common misconceptions, and a light debrief/grading checklist.
 
